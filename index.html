@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IMDB watchlist – Nuvio Katalog</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d12;
+      --card: #141821;
+      --border: #232938;
+      --text: #eef1f7;
+      --muted: #98a2b3;
+      --accent: #f5c518;
+      --btn: #1f2636;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 20px 48px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      background: var(--accent);
+      color: #111;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    p { margin: 8px 0; color: var(--muted); }
+    .manifest-box {
+      display: flex;
+      gap: 10px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .manifest-url {
+      flex: 1 1 320px;
+      background: #0b0d12;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.9rem;
+    }
+    button {
+      background: var(--accent);
+      color: #111;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    button:hover { filter: brightness(1.06); }
+    .steps {
+      margin: 14px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .poster-wrap {
+      aspect-ratio: 2 / 3;
+      background: #10131b;
+      overflow: hidden;
+    }
+    .poster-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .meta {
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+    }
+    .rating { color: var(--accent); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>IMDB watchlist <span class="badge" id="count-badge">57 film</span></h1>
+      <p>Statisk Nuvio/Stremio katalog-addon genereret fra din eksporterede IMDb Watchlist. Indeholder kun film.</p>
+
+      <div class="manifest-box">
+        <input class="manifest-url" id="manifest-input" type="text" readonly aria-label="Manifest URL">
+        <button id="copy-btn" type="button">Kopiér manifest-link</button>
+      </div>
+
+      <ol class="steps">
+        <li>Kopiér linket til <code>manifest.json</code> ovenfor.</li>
+        <li>Åbn <strong>Nuvio</strong> (på PC, web-dashboard eller TV) under <strong>Addons</strong> og indsæt URL'en.</li>
+        <li>Rækken/fanen <strong>IMDB watchlist</strong> vises nu både på PC og TV, når din profil synkroniseres.</li>
+      </ol>
+    </header>
+
+    <main>
+      <div class="grid" id="movie-grid"></div>
+    </main>
+  </div>
+
+  <script>
+    const manifestUrl = new URL('manifest.json', window.location.href).href;
+    const input = document.getElementById('manifest-input');
+    const copyBtn = document.getElementById('copy-btn');
+    input.value = manifestUrl;
+
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(manifestUrl);
+        copyBtn.textContent = 'Kopieret!';
+        setTimeout(() => { copyBtn.textContent = 'Kopiér manifest-link'; }, 1800);
+      } catch {
+        input.select();
+        document.execCommand('copy');
+      }
+    });
+
+    fetch('./catalog/movie/imdb-watchlist.json')
+      .then((res) => res.json())
+      .then((data) => {
+        const metas = Array.isArray(data.metas) ? data.metas : [];
+        document.getElementById('count-badge').textContent = `${metas.length} film`;
+        const grid = document.getElementById('movie-grid');
+        grid.innerHTML = '';
+
+        for (const item of metas) {
+          const card = document.createElement('article');
+          card.className = 'card';
+
+          const posterWrap = document.createElement('div');
+          posterWrap.className = 'poster-wrap';
+          const img = document.createElement('img');
+          img.loading = 'lazy';
+          img.alt = item.name || '';
+          img.src = item.poster || '';
+          posterWrap.appendChild(img);
+
+          const meta = document.createElement('div');
+          meta.className = 'meta';
+
+          const title = document.createElement('div');
+          title.className = 'title';
+          title.textContent = item.name || '';
+
+          const sub = document.createElement('div');
+          sub.className = 'sub';
+
+          const year = document.createElement('span');
+          year.textContent = item.releaseInfo || '';
+
+          const rating = document.createElement('span');
+          rating.className = 'rating';
+          rating.textContent = item.imdbRating ? `★ ${item.imdbRating}` : '';
+
+          sub.appendChild(year);
+          sub.appendChild(rating);
+          meta.appendChild(title);
+          meta.appendChild(sub);
+
+          card.appendChild(posterWrap);
+          card.appendChild(meta);
+          grid.appendChild(card);
+        }
+      })
+      .catch(() => {
+        document.getElementById('movie-grid').textContent = 'Kunne ikke indlæse kataloget.';
+      });
+  </script>
+</body>
+</html>

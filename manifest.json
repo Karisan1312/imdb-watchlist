@@ -1,0 +1,27 @@
+{
+  "id": "com.niklas.nuvio.imdbwatchlist",
+  "version": "1.0.0",
+  "name": "IMDB watchlist",
+  "description": "Statisk IMDb Watchlist med 57 film",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "imdb-watchlist",
+      "name": "IMDB watchlist"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "adult": false,
+    "p2p": false
+  }
+}

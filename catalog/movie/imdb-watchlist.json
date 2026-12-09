@@ -1,0 +1,1114 @@
+{
+  "metas": [
+    {
+      "id": "tt2167266",
+      "type": "movie",
+      "name": "Tracks",
+      "poster": "https://images.metahub.space/poster/medium/tt2167266/img",
+      "background": "https://images.metahub.space/background/medium/tt2167266/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2167266/img",
+      "description": "A young woman goes on a 1,700-mile trek across the deserts of West Australia with four camels and her faithful dog.",
+      "releaseInfo": "2014",
+      "imdbRating": "7.1",
+      "genres": [
+        "Adventure",
+        "Biography",
+        "Drama"
+      ],
+      "director": [
+        "John Curran"
+      ],
+      "runtime": "112 min"
+    },
+    {
+      "id": "tt2042568",
+      "type": "movie",
+      "name": "Inside Llewyn Davis",
+      "poster": "https://images.metahub.space/poster/medium/tt2042568/img",
+      "background": "https://images.metahub.space/background/medium/tt2042568/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2042568/img",
+      "description": "A week in the life of a young singer as he navigates the Greenwich Village folk scene of 1961.",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": [
+        "Ethan Coen",
+        "Joel Coen"
+      ],
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt1334260",
+      "type": "movie",
+      "name": "Never Let Me Go",
+      "poster": "https://images.metahub.space/poster/medium/tt1334260/img",
+      "background": "https://images.metahub.space/background/medium/tt1334260/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1334260/img",
+      "description": "The lives of three friends, from their early school days into young adulthood, when the reality of the world they live in comes knocking.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "director": [
+        "Mark Romanek"
+      ],
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt1174732",
+      "type": "movie",
+      "name": "An Education",
+      "poster": "https://images.metahub.space/poster/medium/tt1174732/img",
+      "background": "https://images.metahub.space/background/medium/tt1174732/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1174732/img",
+      "description": "A coming-of-age story about a teenage girl in 1960s suburban London, and how her life changes with the arrival of a playboy nearly twice her age.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Lone Scherfig"
+      ],
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0986233",
+      "type": "movie",
+      "name": "Hunger",
+      "poster": "https://images.metahub.space/poster/medium/tt0986233/img",
+      "background": "https://images.metahub.space/background/medium/tt0986233/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0986233/img",
+      "description": "Irish republican Bobby Sands leads the inmates of a Northern Irish prison in a hunger strike.",
+      "releaseInfo": "2008",
+      "imdbRating": "7.5",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "director": [
+        "Steve McQueen"
+      ],
+      "runtime": "96 min"
+    },
+    {
+      "id": "tt2347569",
+      "type": "movie",
+      "name": "Frances Ha",
+      "poster": "https://images.metahub.space/poster/medium/tt2347569/img",
+      "background": "https://images.metahub.space/background/medium/tt2347569/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2347569/img",
+      "description": "A New York woman apprentices for a dance company and throws herself headlong into her dreams, even as the possibility of realizing them dwindles.",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Noah Baumbach"
+      ],
+      "runtime": "86 min"
+    },
+    {
+      "id": "tt2378507",
+      "type": "movie",
+      "name": "The Glass Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt2378507/img",
+      "background": "https://images.metahub.space/background/medium/tt2378507/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2378507/img",
+      "description": "A young girl comes of age in a dysfunctional family of nonconformist nomads with a mother who's an eccentric artist and an alcoholic father who would stir the children's imagination with hope as a distraction to their poverty.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.1",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "director": [
+        "Destin Daniel Cretton"
+      ],
+      "runtime": "127 min"
+    },
+    {
+      "id": "tt3416532",
+      "type": "movie",
+      "name": "A Monster Calls",
+      "poster": "https://images.metahub.space/poster/medium/tt3416532/img",
+      "background": "https://images.metahub.space/background/medium/tt3416532/img",
+      "logo": "https://images.metahub.space/logo/medium/tt3416532/img",
+      "description": "Conor, a twelve-year-old boy, encounters an ancient tree monster who proceeds to help him cope with his mother's terminal illness and being bullied in school.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Family"
+      ],
+      "director": [
+        "J.A. Bayona"
+      ],
+      "runtime": "108 min"
+    },
+    {
+      "id": "tt8772262",
+      "type": "movie",
+      "name": "Midsommar",
+      "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
+      "background": "https://images.metahub.space/background/medium/tt8772262/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8772262/img",
+      "description": "A couple travels to Northern Europe to visit a rural hometown's fabled Swedish mid-summer festival. What begins as an idyllic retreat quickly devolves into an increasingly violent and bizarre competition at the hands of a pagan cult.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "director": [
+        "Ari Aster"
+      ],
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt0110116",
+      "type": "movie",
+      "name": "Immortal Beloved",
+      "poster": "https://images.metahub.space/poster/medium/tt0110116/img",
+      "background": "https://images.metahub.space/background/medium/tt0110116/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0110116/img",
+      "description": "A biopic exploring Beethoven's tumultuous life, focusing on his romantic pursuits. The film investigates the identity of the mysterious woman to whom the composer penned a passionate love letter, delving into his complex relations...",
+      "releaseInfo": "1995",
+      "imdbRating": "7.4",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "director": [
+        "Bernard Rose"
+      ],
+      "runtime": "121 min"
+    },
+    {
+      "id": "tt1980929",
+      "type": "movie",
+      "name": "Begin Again",
+      "poster": "https://images.metahub.space/poster/medium/tt1980929/img",
+      "background": "https://images.metahub.space/background/medium/tt1980929/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1980929/img",
+      "description": "A chance encounter between a down-and-out music business executive, and a young singer songwriter new to Manhattan, turns into a promising collaboration between the two talents.",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "director": [
+        "John Carney"
+      ],
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt0118799",
+      "type": "movie",
+      "name": "Life Is Beautiful",
+      "poster": "https://images.metahub.space/poster/medium/tt0118799/img",
+      "background": "https://images.metahub.space/background/medium/tt0118799/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0118799/img",
+      "description": "When an open-minded Jewish waiter and his son become victims of the Holocaust, he uses a perfect mixture of will, humor and imagination to protect his son from the dangers around their camp.",
+      "releaseInfo": "1997",
+      "imdbRating": "8.6",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Roberto Benigni"
+      ],
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt0105695",
+      "type": "movie",
+      "name": "Unforgiven",
+      "poster": "https://images.metahub.space/poster/medium/tt0105695/img",
+      "background": "https://images.metahub.space/background/medium/tt0105695/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0105695/img",
+      "description": "Retired Old West gunslinger Will Munny reluctantly takes on one last job to avenge an injustice with the help of his old partner and a young would-be gunman calling himself \"The Schofield Kid\".",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "director": [
+        "Clint Eastwood"
+      ],
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt8108268",
+      "type": "movie",
+      "name": "The Tashkent Files",
+      "poster": "https://images.metahub.space/poster/medium/tt8108268/img",
+      "background": "https://images.metahub.space/background/medium/tt8108268/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8108268/img",
+      "description": "Revolves around the mysterious death of India's 2nd Prime Minister Shri Lal Bahadur Shastri and attempts to uncover if he had actually died a natural death, or, as alleged, was assassinated.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "director": [
+        "Vivek Agnihotri"
+      ],
+      "runtime": "144 min"
+    },
+    {
+      "id": "tt0138704",
+      "type": "movie",
+      "name": "Pi",
+      "poster": "https://images.metahub.space/poster/medium/tt0138704/img",
+      "background": "https://images.metahub.space/background/medium/tt0138704/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0138704/img",
+      "description": "A paranoid mathematician searches for a key number that will unlock the universal patterns found in nature.",
+      "releaseInfo": "1998",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "director": [
+        "Darren Aronofsky"
+      ],
+      "runtime": "84 min"
+    },
+    {
+      "id": "tt0114746",
+      "type": "movie",
+      "name": "12 Monkeys",
+      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
+      "background": "https://images.metahub.space/background/medium/tt0114746/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0114746/img",
+      "description": "In a future world devastated by disease, a convict is sent back in time to gather information about the man-made virus that wiped out most of the human population on the planet.",
+      "releaseInfo": "1996",
+      "imdbRating": "8.0",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": [
+        "Terry Gilliam"
+      ],
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt0074486",
+      "type": "movie",
+      "name": "Eraserhead",
+      "poster": "https://images.metahub.space/poster/medium/tt0074486/img",
+      "background": "https://images.metahub.space/background/medium/tt0074486/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0074486/img",
+      "description": "Henry Spencer tries to survive his industrial environment, his angry girlfriend, and the unbearable screams of his newborn mutant child.",
+      "releaseInfo": "1978",
+      "imdbRating": "7.2",
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "director": [
+        "David Lynch"
+      ],
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt14208870",
+      "type": "movie",
+      "name": "The Fabelmans",
+      "poster": "https://images.metahub.space/poster/medium/tt14208870/img",
+      "background": "https://images.metahub.space/background/medium/tt14208870/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14208870/img",
+      "description": "Growing up in post-World War II era Arizona, young Sammy Fabelman aspires to become a filmmaker as he reaches adolescence, but soon discovers a shattering family secret and explores how the power of films can help him see the truth.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "director": [
+        "Steven Spielberg"
+      ],
+      "runtime": "151 min"
+    },
+    {
+      "id": "tt7322224",
+      "type": "movie",
+      "name": "Triangle of Sadness",
+      "poster": "https://images.metahub.space/poster/medium/tt7322224/img",
+      "background": "https://images.metahub.space/background/medium/tt7322224/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7322224/img",
+      "description": "A fashion model celebrity couple join an eventful cruise for the super-rich.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": [
+        "Ruben Östlund"
+      ],
+      "runtime": "147 min"
+    },
+    {
+      "id": "tt5990474",
+      "type": "movie",
+      "name": "Columbus",
+      "poster": "https://images.metahub.space/poster/medium/tt5990474/img",
+      "background": "https://images.metahub.space/background/medium/tt5990474/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5990474/img",
+      "description": "A Korean-born man finds himself stuck in Columbus, Indiana, where his architect father is in a coma. The man meets a young woman who wants to stay in Columbus with her mother, a recovering addict, instead of pursuing her own dreams.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Kogonada"
+      ],
+      "runtime": "104 min"
+    },
+    {
+      "id": "tt5363618",
+      "type": "movie",
+      "name": "Sound of Metal",
+      "poster": "https://images.metahub.space/poster/medium/tt5363618/img",
+      "background": "https://images.metahub.space/background/medium/tt5363618/img",
+      "logo": "https://images.metahub.space/logo/medium/tt5363618/img",
+      "description": "A drummer begins to experience hearing loss and fears for his music career.",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "director": [
+        "Darius Marder"
+      ],
+      "runtime": "121 min"
+    },
+    {
+      "id": "tt9051908",
+      "type": "movie",
+      "name": "Living",
+      "poster": "https://images.metahub.space/poster/medium/tt9051908/img",
+      "background": "https://images.metahub.space/background/medium/tt9051908/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9051908/img",
+      "description": "In 1950s London, a humorless bureaucrat decides to take time off work to experience life after receiving a grim diagnosis.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Oliver Hermanus"
+      ],
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt0230838",
+      "type": "movie",
+      "name": "Sweet November",
+      "poster": "https://images.metahub.space/poster/medium/tt0230838/img",
+      "background": "https://images.metahub.space/background/medium/tt0230838/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0230838/img",
+      "description": "A workaholic executive, and an unconventional woman agree to a personal relationship for a short period. In this short period she changes his life.",
+      "releaseInfo": "2001",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Pat O&apos;Connor"
+      ],
+      "runtime": "119 min"
+    },
+    {
+      "id": "tt0091251",
+      "type": "movie",
+      "name": "Come and See",
+      "poster": "https://images.metahub.space/poster/medium/tt0091251/img",
+      "background": "https://images.metahub.space/background/medium/tt0091251/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0091251/img",
+      "description": "After finding a rifle, a Belarusian teenager joins Soviet partisans in World War II and is swept into the harrowing realities of Nazi occupation.",
+      "releaseInfo": "1985",
+      "imdbRating": "8.3",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "War"
+      ],
+      "director": [
+        "Elem Klimov"
+      ],
+      "runtime": "142 min"
+    },
+    {
+      "id": "tt0297884",
+      "type": "movie",
+      "name": "Far from Heaven",
+      "poster": "https://images.metahub.space/poster/medium/tt0297884/img",
+      "background": "https://images.metahub.space/background/medium/tt0297884/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0297884/img",
+      "description": "In 1950s Connecticut, a flustered housewife faces a marital crisis and mounting racial tensions in the outside world.",
+      "releaseInfo": "2003",
+      "imdbRating": "7.3",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Todd Haynes"
+      ],
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt0175880",
+      "type": "movie",
+      "name": "Magnolia",
+      "poster": "https://images.metahub.space/poster/medium/tt0175880/img",
+      "background": "https://images.metahub.space/background/medium/tt0175880/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0175880/img",
+      "description": "An epic mosaic of interrelated characters search for love, forgiveness and meaning in the San Fernando Valley.",
+      "releaseInfo": "2000",
+      "imdbRating": "8.0",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "runtime": "189 min"
+    },
+    {
+      "id": "tt26242228",
+      "type": "movie",
+      "name": "Empire",
+      "poster": "https://live.metahub.space/poster/small/tt26242228/img",
+      "background": "https://live.metahub.space/background/medium/tt26242228/img",
+      "logo": "https://live.metahub.space/logo/medium/tt26242228/img",
+      "description": "As a “free colored” woman, Anna Elizabeth Heegaard is wealthy and owns her own slaves when she begins a love affair with the Danish colony’s governor-general Peter von Scholten. During communal feasts, they discuss social reforms while a slave boy hangs above the table and cools the diners with a feather. And in the shadows, whispers begin of a slave revolt.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.4",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "History"
+      ],
+      "director": [
+        "Frederikke Aspöck"
+      ],
+      "runtime": "93 min"
+    },
+    {
+      "id": "tt0116908",
+      "type": "movie",
+      "name": "The Long Kiss Goodnight",
+      "poster": "https://images.metahub.space/poster/medium/tt0116908/img",
+      "background": "https://images.metahub.space/background/medium/tt0116908/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0116908/img",
+      "description": "Government agents come after an amnesiac woman, who gradually remembers her past.",
+      "releaseInfo": "1996",
+      "imdbRating": "6.8",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "director": [
+        "Renny Harlin"
+      ],
+      "runtime": "121 min"
+    },
+    {
+      "id": "tt0375912",
+      "type": "movie",
+      "name": "Layer Cake",
+      "poster": "https://images.metahub.space/poster/medium/tt0375912/img",
+      "background": "https://images.metahub.space/background/medium/tt0375912/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0375912/img",
+      "description": "A successful cocaine dealer gets two tough assignments from his boss on the eve of his planned early retirement.",
+      "releaseInfo": "2005",
+      "imdbRating": "7.2",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": [
+        "Matthew Vaughn"
+      ],
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt4302938",
+      "type": "movie",
+      "name": "Kubo and the Two Strings",
+      "poster": "https://images.metahub.space/poster/medium/tt4302938/img",
+      "background": "https://images.metahub.space/background/medium/tt4302938/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4302938/img",
+      "description": "A young boy named Kubo must locate a magical suit of armour worn by his late father in order to defeat a vengeful spirit from the past.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "director": [
+        "Travis Knight"
+      ],
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt0390384",
+      "type": "movie",
+      "name": "Primer",
+      "poster": "https://images.metahub.space/poster/medium/tt0390384/img",
+      "background": "https://images.metahub.space/background/medium/tt0390384/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0390384/img",
+      "description": "Four friends/fledgling entrepreneurs, knowing that there's something bigger and more innovative than the different error-checking devices they've built, wrestle over their new invention.",
+      "releaseInfo": "2005",
+      "imdbRating": "6.7",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "director": [
+        "Shane Carruth"
+      ],
+      "runtime": "77 min"
+    },
+    {
+      "id": "tt2397535",
+      "type": "movie",
+      "name": "Predestination",
+      "poster": "https://images.metahub.space/poster/medium/tt2397535/img",
+      "background": "https://images.metahub.space/background/medium/tt2397535/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2397535/img",
+      "description": "As his last assignment, a temporal agent is tasked to travel back in time and prevent a bomb attack in New York in 1975. The hunt, however, turns out to be beyond the bounds of possibility.",
+      "releaseInfo": "2015",
+      "imdbRating": "7.4",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "director": [
+        "Michael Spierig",
+        "Peter Spierig"
+      ],
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt21192142",
+      "type": "movie",
+      "name": "All of Us Strangers",
+      "poster": "https://images.metahub.space/poster/medium/tt21192142/img",
+      "background": "https://images.metahub.space/background/medium/tt21192142/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21192142/img",
+      "description": "A screenwriter drawn back to his childhood home enters into a fledgling relationship with his downstairs neighbor while discovering a mysterious new way to heal from losing his parents 30 years ago.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Andrew Haigh"
+      ],
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt23561236",
+      "type": "movie",
+      "name": "American Fiction",
+      "poster": "https://images.metahub.space/poster/medium/tt23561236/img",
+      "background": "https://images.metahub.space/background/medium/tt23561236/img",
+      "logo": "https://images.metahub.space/logo/medium/tt23561236/img",
+      "description": "A novelist who's fed up with the establishment profiting from Black entertainment uses a pen name to write a book that propels him into the heart of the hypocrisy and madness he claims to disdain.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": [
+        "Cord Jefferson"
+      ],
+      "runtime": "117 min"
+    },
+    {
+      "id": "tt0842926",
+      "type": "movie",
+      "name": "The Kids Are All Right",
+      "poster": "https://images.metahub.space/poster/medium/tt0842926/img",
+      "background": "https://images.metahub.space/background/medium/tt0842926/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0842926/img",
+      "description": "Two children conceived by artificial insemination bring their biological father into their non-traditional family life.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Lisa Cholodenko"
+      ],
+      "runtime": "106 min"
+    },
+    {
+      "id": "tt0097216",
+      "type": "movie",
+      "name": "Do the Right Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0097216/img",
+      "background": "https://images.metahub.space/background/medium/tt0097216/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0097216/img",
+      "description": "On the hottest day of the year on a street in the Bedford-Stuyvesant section of Brooklyn, everyone's hatred and bigotry smolder and build until violence erupts.",
+      "releaseInfo": "1989",
+      "imdbRating": "7.9",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": [
+        "Spike Lee"
+      ],
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt0094947",
+      "type": "movie",
+      "name": "Dangerous Liaisons",
+      "poster": "https://images.metahub.space/poster/medium/tt0094947/img",
+      "background": "https://images.metahub.space/background/medium/tt0094947/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0094947/img",
+      "description": "A scheming widow and her manipulative ex-lover make a bet regarding the corruption of a recently married woman.",
+      "releaseInfo": "1989",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Stephen Frears"
+      ],
+      "runtime": "119 min"
+    },
+    {
+      "id": "tt0189998",
+      "type": "movie",
+      "name": "Shadow of the Vampire",
+      "poster": "https://images.metahub.space/poster/medium/tt0189998/img",
+      "background": "https://images.metahub.space/background/medium/tt0189998/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0189998/img",
+      "description": "The filming of Nosferatu (1922) is hampered by the fact that its star Max Schreck is taking the role of a vampire far more seriously than seems humanly possible.",
+      "releaseInfo": "2001",
+      "imdbRating": "6.9",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "director": [
+        "E. Elias Merhige"
+      ],
+      "runtime": "95 min"
+    },
+    {
+      "id": "tt1313092",
+      "type": "movie",
+      "name": "Animal Kingdom",
+      "poster": "https://images.metahub.space/poster/medium/tt1313092/img",
+      "background": "https://images.metahub.space/background/medium/tt1313092/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1313092/img",
+      "description": "A seventeen-year-old navigates his survival amongst an explosive criminal family and the detective who thinks he can save him.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.2",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "director": [
+        "David Michôd"
+      ],
+      "runtime": "113 min"
+    },
+    {
+      "id": "tt1433811",
+      "type": "movie",
+      "name": "Disconnect",
+      "poster": "https://images.metahub.space/poster/medium/tt1433811/img",
+      "background": "https://images.metahub.space/background/medium/tt1433811/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1433811/img",
+      "description": "A drama centered on a group of people searching for human connections in today's wired world.",
+      "releaseInfo": "2013",
+      "imdbRating": "7.5",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "director": [
+        "Henry Alex Rubin"
+      ],
+      "runtime": "116 min"
+    },
+    {
+      "id": "tt2170299",
+      "type": "movie",
+      "name": "Bad Words",
+      "poster": "https://images.metahub.space/poster/medium/tt2170299/img",
+      "background": "https://images.metahub.space/background/medium/tt2170299/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2170299/img",
+      "description": "A spelling bee loser sets out to exact revenge by finding a loophole and attempting to win as an adult.",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": [
+        "Jason Bateman"
+      ],
+      "runtime": "89 min"
+    },
+    {
+      "id": "tt19864832",
+      "type": "movie",
+      "name": "La Cocina",
+      "poster": "https://images.metahub.space/poster/medium/tt19864832/img",
+      "background": "https://images.metahub.space/background/medium/tt19864832/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19864832/img",
+      "description": "In the heart of a bustling Times Square kitchen, dreams and desperation collide as the staff each chase the elusive American dream.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Alonso Ruizpalacios"
+      ],
+      "runtime": "139 min"
+    },
+    {
+      "id": "tt0072890",
+      "type": "movie",
+      "name": "Dog Day Afternoon",
+      "poster": "https://images.metahub.space/poster/medium/tt0072890/img",
+      "background": "https://images.metahub.space/background/medium/tt0072890/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0072890/img",
+      "description": "Three amateur robbers plan to hold up a Brooklyn bank. A nice, simple robbery: Walk in, take the money, and run. Unfortunately, the supposedly uncomplicated heist suddenly becomes a bizarre nightmare as everything that could go wr...",
+      "releaseInfo": "1975",
+      "imdbRating": "8.0",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "director": [
+        "Sidney Lumet"
+      ],
+      "runtime": "124 min"
+    },
+    {
+      "id": "tt11563598",
+      "type": "movie",
+      "name": "A Complete Unknown",
+      "poster": "https://images.metahub.space/poster/medium/tt11563598/img",
+      "background": "https://images.metahub.space/background/medium/tt11563598/img",
+      "logo": "https://images.metahub.space/logo/medium/tt11563598/img",
+      "description": "In 1961, an unknown 19-year-old Bob Dylan arrives in New York City with his guitar and forges relationships with musical icons on his meteoric rise, culminating in a groundbreaking performance that reverberates around the world.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music"
+      ],
+      "director": [
+        "James Mangold"
+      ],
+      "runtime": "141 min"
+    },
+    {
+      "id": "tt1527793",
+      "type": "movie",
+      "name": "No Other Choice",
+      "poster": "https://images.metahub.space/poster/medium/tt1527793/img",
+      "background": "https://images.metahub.space/background/medium/tt1527793/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1527793/img",
+      "description": "After being fired, a man devises a unique plan to secure a new job: eliminate his competition.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "director": [
+        "Park Chan-wook"
+      ],
+      "runtime": "139 min"
+    },
+    {
+      "id": "tt4016934",
+      "type": "movie",
+      "name": "The Handmaiden",
+      "poster": "https://images.metahub.space/poster/medium/tt4016934/img",
+      "background": "https://images.metahub.space/background/medium/tt4016934/img",
+      "logo": "https://images.metahub.space/logo/medium/tt4016934/img",
+      "description": "In 1930s Korea, a girl is hired as a handmaiden to a Japanese heiress who lives a secluded life on a countryside estate. But the maid has a secret: She is a pickpocket recruited by a swindler to help seduce the Lady and steal her ...",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "director": [
+        "Park Chan-wook"
+      ],
+      "runtime": "145 min"
+    },
+    {
+      "id": "tt7587876",
+      "type": "movie",
+      "name": "Hope Gap",
+      "poster": "https://images.metahub.space/poster/medium/tt7587876/img",
+      "background": "https://images.metahub.space/background/medium/tt7587876/img",
+      "logo": "https://images.metahub.space/logo/medium/tt7587876/img",
+      "description": "A couple's visit with their son takes a dramatic turn when the father tells him he plans on leaving his mother.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.8",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "William Nicholson"
+      ],
+      "runtime": "100 min"
+    },
+    {
+      "id": "tt0367089",
+      "type": "movie",
+      "name": "The Squid and the Whale",
+      "poster": "https://images.metahub.space/poster/medium/tt0367089/img",
+      "background": "https://images.metahub.space/background/medium/tt0367089/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0367089/img",
+      "description": "Follows two young boys dealing with their parents' divorce in Brooklyn in the 1980s.",
+      "releaseInfo": "2005",
+      "imdbRating": "7.3",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "director": [
+        "Noah Baumbach"
+      ],
+      "runtime": "81 min"
+    },
+    {
+      "id": "tt0107822",
+      "type": "movie",
+      "name": "The Piano",
+      "poster": "https://images.metahub.space/poster/medium/tt0107822/img",
+      "background": "https://images.metahub.space/background/medium/tt0107822/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0107822/img",
+      "description": "In the mid-19th century a mute woman is sent to New Zealand along with her young daughter and prized piano for an arranged marriage to a farmer, but is soon lusted after by a farm worker.",
+      "releaseInfo": "1994",
+      "imdbRating": "7.5",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "director": [
+        "Jane Campion"
+      ],
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt0307901",
+      "type": "movie",
+      "name": "25th Hour",
+      "poster": "https://images.metahub.space/poster/medium/tt0307901/img",
+      "background": "https://images.metahub.space/background/medium/tt0307901/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0307901/img",
+      "description": "Cornered by the DEA, convicted New York drug dealer Montgomery Brogan reevaluates his life in the 24 remaining hours before facing a seven-year jail term.",
+      "releaseInfo": "2003",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Spike Lee"
+      ],
+      "runtime": "135 min"
+    },
+    {
+      "id": "tt0117381",
+      "type": "movie",
+      "name": "Primal Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt0117381/img",
+      "background": "https://images.metahub.space/background/medium/tt0117381/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0117381/img",
+      "description": "A high-profile murder intrigues a publicity hungry lawyer.",
+      "releaseInfo": "1996",
+      "imdbRating": "7.7",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "director": [
+        "Gregory Hoblit"
+      ],
+      "runtime": "130 min"
+    },
+    {
+      "id": "tt0114069",
+      "type": "movie",
+      "name": "Outbreak",
+      "poster": "https://images.metahub.space/poster/medium/tt0114069/img",
+      "background": "https://images.metahub.space/background/medium/tt0114069/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0114069/img",
+      "description": "A team of Army doctors struggle to find a cure for the deadly Motaba virus that was transported from Africa to North America by a white-headed Capuchin monkey and is now spreading quickly throughout a small California town.",
+      "releaseInfo": "1995",
+      "imdbRating": "6.6",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "director": [
+        "Wolfgang Petersen"
+      ],
+      "runtime": "129 min"
+    },
+    {
+      "id": "tt1563738",
+      "type": "movie",
+      "name": "One Day",
+      "poster": "https://images.metahub.space/poster/medium/tt1563738/img",
+      "background": "https://images.metahub.space/background/medium/tt1563738/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1563738/img",
+      "description": "After spending the night together on the eve of their college graduation, Dexter and Emma are shown each year on the same date to see where they are in their lives. They are sometimes together, and sometimes not.",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "director": [
+        "Lone Scherfig"
+      ],
+      "runtime": "107 min"
+    },
+    {
+      "id": "tt19770238",
+      "type": "movie",
+      "name": "Aftersun",
+      "poster": "https://images.metahub.space/poster/medium/tt19770238/img",
+      "background": "https://images.metahub.space/background/medium/tt19770238/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19770238/img",
+      "description": "Sophie reflects on the shared joy and private melancholy of a holiday she took with her father twenty years earlier. Memories real and imagined fill the gaps between as she tries to reconcile the father she knew with the man she d...",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Charlotte Wells"
+      ],
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt0072684",
+      "type": "movie",
+      "name": "Barry Lyndon",
+      "poster": "https://images.metahub.space/poster/medium/tt0072684/img",
+      "background": "https://images.metahub.space/background/medium/tt0072684/img",
+      "logo": "https://images.metahub.space/logo/medium/tt0072684/img",
+      "description": "An Irish rogue wins the heart of a rich widow and assumes her dead husband's aristocratic position in 18th-century England.",
+      "releaseInfo": "1975",
+      "imdbRating": "8.1",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "War"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "runtime": "188 min"
+    },
+    {
+      "id": "tt1399683",
+      "type": "movie",
+      "name": "Winter's Bone",
+      "poster": "https://images.metahub.space/poster/medium/tt1399683/img",
+      "background": "https://images.metahub.space/background/medium/tt1399683/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1399683/img",
+      "description": "An unflinching Ozark Mountain girl hacks through dangerous social terrain as she hunts down her drug-dealing father while trying to keep her family intact.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.1",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "director": [
+        "Debra Granik"
+      ],
+      "runtime": "101 min"
+    },
+    {
+      "id": "tt1560747",
+      "type": "movie",
+      "name": "The Master",
+      "poster": "https://images.metahub.space/poster/medium/tt1560747/img",
+      "background": "https://images.metahub.space/background/medium/tt1560747/img",
+      "logo": "https://images.metahub.space/logo/medium/tt1560747/img",
+      "description": "A Naval veteran arrives home from war unsettled and uncertain of his future - until he is tantalized by a cult and its charismatic leader.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "runtime": "137 min"
+    }
+  ]
+}
